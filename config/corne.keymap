@@ -195,7 +195,7 @@
                 &kp Q &kp W &kp E &kp R &kp T     &kp Y &kp U &kp I &kp O &kp P
                 HRML(A, S, D, F) &kp G            &kp H HRMR(J, K, L, SQT)
                 &kp Z &kp X &kp C &kp V &kp B     &kp N &kp M &kp COMMA &kp DOT &kp FSLH
-                &kp F19    &lt 5 ESCAPE  &lt 4 SPACE    &lt 1 RETURN  &lt 2 BACKSPACE  &lt 3 DELETE
+                &kp GLOBE    &lt 5 ESCAPE  &lt 4 SPACE    &lt 1 RETURN  &lt 2 BACKSPACE  &lt 3 DELETE
             >;
         };
                 
