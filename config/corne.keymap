@@ -129,6 +129,7 @@
         };
 
         combo_hyper {
+            layers = <0 1>;
             bindings = <&sk LC(LA(LS(LGUI)))>;
             key-positions = <12 13>;
             timeout-ms = <30>;
@@ -136,6 +137,7 @@
         };
 
         combo_meh {
+            layers = <0 1>;
             bindings = <&sk LC(LA(LSHFT))>;
             key-positions = <16 17>;
             timeout-ms = <30>;
@@ -143,6 +145,7 @@
         };
 
         combo_asd_caps {
+            layers = <0 1>;
             bindings = <&kp CAPSLOCK>;
             key-positions = <10 11 12>;
             timeout-ms = <30>;
