@@ -226,6 +226,14 @@
     };
 
     behaviors {
+        num_sym_ht: num_sym_hold_tap {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <200>;
+            bindings = <&mo>, <&tog>;
+        };
+
         as_kp: auto_shift_key_press {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
@@ -279,7 +287,7 @@
                 &kp Q &kp W &kp E &kp R &kp T     &kp Y &kp U &kp I &kp O &kp P
                 HRML(A, S, D, F) &kp G            &kp H HRMR(J, K, L) &sk LC(LA(LGUI))
                 &kp Z &kp X &kp C &kp V &kp B     &kp N &kp M &kp COMMA &kp DOT &kp FSLH
-                &kp LSHFT &kp LGUI &lt 3 SPACE    &tog 2 &kp LALT &kp RCTRL
+                &kp LSHFT &kp LGUI &lt 3 SPACE    &num_sym_ht 2 2 &kp LALT &kp RCTRL
             >;
         };
                 
@@ -289,7 +297,7 @@
                 &kp Q &kp W &kp E &kp R &kp T     &kp Y &kp U &kp I &kp O &kp P
                 WIN_HRML(A, S, D, F) &kp G            &kp H WIN_HRMR(J, K, L) &sk LC(LA(LGUI))
                 &kp Z &kp X &kp C &kp V &kp B     &kp N &kp M &kp COMMA &kp DOT &kp FSLH
-                &kp LSHFT &kp LCTRL &lt 3 SPACE    &tog 2 &kp LALT &kp RGUI
+                &kp LSHFT &kp LCTRL &lt 3 SPACE    &num_sym_ht 2 2 &kp LALT &kp RGUI
             >;
         };
 
