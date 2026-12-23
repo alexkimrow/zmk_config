@@ -233,6 +233,14 @@
         };
     };
 
+    conditional_layers {
+        compatible = "zmk,conditional-layers";
+        tri_layer {
+            if-layers = <2 3>;
+            then-layer = <4>;
+        };
+    };
+
     behaviors {
         num_sym_ht: num_sym_hold_tap {
             compatible = "zmk,behavior-hold-tap";
@@ -322,9 +330,19 @@
         nav_layer {
             display-name = "Nav";
             bindings = <
-                &bt1_win &bt2_mac &bt3_mac &bt4_mac &bt5_mac     &kp PSCRN &kp HOME &kp UP &kp C_VOL_DN &kp C_VOL_UP
+                &none &none &none &none &none     &kp PSCRN &kp HOME &kp UP &kp C_VOL_DN &kp C_VOL_UP
                 &kp LSHFT &kp LCTRL &kp LALT &kp LGUI &tog 3     &kp PG_UP &kp LEFT &kp DOWN &kp RIGHT &kp C_MUTE
-                &bt BT_CLR &kp C_BRI_DN &kp C_BRI_UP &kp LC(LA(DEL)) &kp DELETE     &kp PG_DN &kp END &kp C_PREV &kp C_PP &kp C_NEXT
+                &none &kp C_BRI_DN &kp C_BRI_UP &kp LC(LA(DEL)) &kp DELETE     &kp PG_DN &kp END &kp C_PREV &kp C_PP &kp C_NEXT
+                &trans &trans &trans    &trans &trans &trans
+            >;
+        };
+
+        system_layer {
+            display-name = "System";
+            bindings = <
+                &bt1_win &bt2_mac &bt3_mac &bt4_mac &bt5_mac     &none &none &none &none &none
+                &none &none &none &none &none     &none &none &none &none &none
+                &bt BT_CLR &none &none &none &none     &none &none &none &none &none
                 &trans &trans &trans    &trans &trans &trans
             >;
         };
